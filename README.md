@@ -28,9 +28,12 @@ Go to **NVDA Menu -> Preferences -> Input gestures**, and expand the **BatteryAn
 * Announces the system charging status.
 
 ## Settings
-Go to **NVDA Menu -> Preferences -> Settings -> BatteryAnnouncer** to configure the add-on. You can reorder the reported items, select/deselect all items, toggle options like reading Wh as WattHour or announcing cycle count context, and manually check for updates.
+Go to **NVDA Menu -> Preferences -> Settings -> BatteryAnnouncer** to configure the add-on. You can reorder the reported items (the Move Up and Move Down buttons say the new position, or that the item is already at the top or bottom), select/deselect all items, toggle options like reading Wh as WattHour or announcing cycle count context, and manually check for updates.
 
 ## Changelog
+### v1.3
+* The Move Up and Move Down buttons in the settings now say the new position of the item, for example "Cycle Count, 2 of 9". On the first item, Move Up says "Already at the top"; on the last item, Move Down says "Already at the bottom".
+
 ### v1.2
 * Minor bug fixes and logic improvements.
 * Simplified charging status terminology (Plugged in / Unplugged).
