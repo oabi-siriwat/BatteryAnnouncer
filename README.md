@@ -1,5 +1,7 @@
 # BatteryAnnouncer
 
+[อ่านภาษาไทย](README.th.md)
+
 * Author: Oabi Siriwat
 * NVDA compatibility: 2023.1 and later
 
@@ -11,7 +13,7 @@ BatteryAnnouncer is a powerful NVDA add-on that provides in-depth hardware batte
 * **System Charging Status**: Instantly know if your device is plugged in or on battery.
 * Fully customizable reporting: choose exactly which details you want to hear and in what order via the NVDA Settings dialog.
 * Supports copying the report to the clipboard and viewing it in a custom text window.
-* **Auto-Update Check**: The add-on silently checks for updates in the background on startup, and provides a direct download/installation prompt if a new version is found. You can also manually check for updates via the settings panel.
+* **Auto-Update Check**: The add-on silently checks for updates in the background on startup, and provides a direct download/installation prompt if a new version is found. You can also manually check for updates via the settings panel. Before an update is installed, a window shows what is new in that version.
 
 ## Default Commands
 The add-on uses the standard battery shortcut with enhanced features based on how many times you press it:
