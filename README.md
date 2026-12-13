@@ -34,6 +34,9 @@ Go to **NVDA Menu -> Preferences -> Input gestures**, and expand the **BatteryAn
 Go to **NVDA Menu -> Preferences -> Settings -> BatteryAnnouncer** to configure the add-on. You can reorder the reported items (the Move Up and Move Down buttons say the new position, or that the item is already at the top or bottom), select/deselect all items, toggle options like reading Wh as WattHour or announcing cycle count context, and manually check for updates.
 
 ## Changelog
+### v1.6
+* Bug fixes.
+
 ### v1.5
 * New: in a computer with more than one battery, every battery is reported.
 * Bug fixes.
